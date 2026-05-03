@@ -1,0 +1,11 @@
+C:\Users\hmssa\eclipse-workspace\SPRIING\src\main\java\controller\AuthController.java
+C:\Users\hmssa\eclipse-workspace\SPRIING\src\main\java\controller\ProduitController.java
+C:\Users\hmssa\eclipse-workspace\SPRIING\src\main\java\dao\ProduitDAO.java
+C:\Users\hmssa\eclipse-workspace\SPRIING\src\main\java\dao\ProduitImpl.java
+C:\Users\hmssa\eclipse-workspace\SPRIING\src\main\java\dao\UserDAO.java
+C:\Users\hmssa\eclipse-workspace\SPRIING\src\main\java\dao\UserImpl.java
+C:\Users\hmssa\eclipse-workspace\SPRIING\src\main\java\model\Produit.java
+C:\Users\hmssa\eclipse-workspace\SPRIING\src\main\java\model\User.java
+C:\Users\hmssa\eclipse-workspace\SPRIING\src\main\java\services\ProduitService.java
+C:\Users\hmssa\eclipse-workspace\SPRIING\src\main\java\services\UserService.java
+C:\Users\hmssa\eclipse-workspace\SPRIING\src\main\java\utils\HibernateUtil.java

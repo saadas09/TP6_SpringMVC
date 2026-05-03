@@ -1,0 +1,11 @@
+dao\UserImpl.class
+dao\ProduitImpl.class
+services\UserService.class
+controller\ProduitController.class
+services\ProduitService.class
+utils\HibernateUtil.class
+dao\UserDAO.class
+dao\ProduitDAO.class
+model\Produit.class
+controller\AuthController.class
+model\User.class
